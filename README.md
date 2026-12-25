@@ -14,4 +14,5 @@ Hands-on web application security notes, lab write-ups, and testing methodology 
 ## Labs Index
 | Lab | Target | Focus Areas | SY0-701 Alignment | Write-up |
 | :--- | :--- | :--- | :--- | :--- |
-| 01 | OWASP Juice Shop | Passive Recon, Error Handling (`SQLITE_ERROR`), 10-Column UNION SQLi | Domain 2.3, 2.5, 4.3 | [View Lab 01](labs/01-juice-shop-recon-sqli.md) |
+| 01 | OWASP Juice Shop | Passive Recon, Error Handling (`SQLITE_ERROR`), 10-Column UNION SQLi | Domain 2.3, 2.5, 4.3 | [View Lab 01](labs/lab-01/01-juice-shop-recon-sqli.md) |
+| 02 | OWASP Juice Shop | SQLi Login Bypass (`POST /rest/user/login`), Basket IDOR (`GET /rest/basket/{id}`) | Domain 2 & Domain 4 | [View Lab 02](labs/lab-02/README.md) |
